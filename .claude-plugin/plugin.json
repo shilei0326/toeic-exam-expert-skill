@@ -1,0 +1,19 @@
+{
+  "name": "toeic-exam-expert",
+  "version": "1.0.0",
+  "description": "TOEIC official-level exam question generation and detailed explanation expert. Creates TOEIC-standard questions with comprehensive analysis.",
+  "author": {
+    "name": "shilei0326",
+    "email": "shilei0326@gmail.com"
+  },
+  "keywords": [
+    "TOEIC",
+    "托业",
+    "English",
+    "exam",
+    "test",
+    "business",
+    "vocabulary"
+  ],
+  "license": "MIT"
+}
